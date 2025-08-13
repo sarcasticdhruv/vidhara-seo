@@ -1,0 +1,56 @@
+# Vidhira - AI SEO Automation Agent for Agencies
+# https://vidhira.ai/robots.txt
+
+# Allow major search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Allow social media crawlers
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+# General bot rules
+User-agent: *
+Allow: /
+
+# Optimize crawl efficiency
+Crawl-delay: 1
+
+# Block sensitive areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /*?*
+Disallow: /login
+Disallow: /register
+Disallow: /reset-password
+
+# Allow important public pages
+Allow: /about
+Allow: /pricing
+Allow: /features
+Allow: /contact
+Allow: /blog/
+
+# Sitemap location
+Sitemap: https://vidhira.ai/sitemap.xml
+
+# Control aggressive crawlers
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: SemrushBot
+Crawl-delay: 10
+
+User-agent: MJ12bot
+Disallow: /
